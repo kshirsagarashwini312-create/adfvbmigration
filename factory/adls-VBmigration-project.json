@@ -1,0 +1,16 @@
+{
+	"name": "adls-VBmigration-project",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d0b91716-0a00-4203-a4b6-b701a226ac4b",
+		"tenantId": "0e9f5f4b-29e1-40fc-b7e9-c8646308a129"
+	}
+}
