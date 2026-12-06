@@ -1,0 +1,87 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adls-VBmigration-project"
+		},
+		"ADLS_SQL_PARQUET_accountKey": {
+			"value": ""
+		},
+		"ADLS_SQL_PARQUET1_accountKey": {
+			"value": ""
+		},
+		"ADLS_SQL_PARQUET2_accountKey": {
+			"value": ""
+		},
+		"DS_SQLSRVR_TABLLUKP_password": {
+			"value": ""
+		},
+		"DS_Sqltable_Parquet_accountKey": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_SQLSERVER_TBLLKUP_password": {
+			"value": ""
+		},
+		"LS_OnPrem_Sqlsrver_DW_password": {
+			"value": ""
+		},
+		"ADLS_SQL_PARQUET_properties_typeProperties_url": {
+			"value": "https://adlsvbsinkstorage.dfs.core.windows.net/"
+		},
+		"ADLS_SQL_PARQUET1_properties_typeProperties_url": {
+			"value": "https://adlsvbsinkstorage.dfs.core.windows.net/"
+		},
+		"ADLS_SQL_PARQUET2_properties_typeProperties_url": {
+			"value": "https://adlsnewsinkstorage.dfs.core.windows.net/"
+		},
+		"DS_SQLSRVR_TABLLUKP_properties_typeProperties_server": {
+			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
+		},
+		"DS_SQLSRVR_TABLLUKP_properties_typeProperties_database": {
+			"value": "Visionboard_DB"
+		},
+		"DS_SQLSRVR_TABLLUKP_properties_typeProperties_userName": {
+			"value": "azure_user"
+		},
+		"DS_Sqltable_Parquet_properties_typeProperties_url": {
+			"value": "https://adlsvbsinkstorage.dfs.core.windows.net/"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "Visionboard_DB"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "azure_user"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
+			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
+			"value": "Visionboard_DB"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
+			"value": "azure_user"
+		},
+		"LS_OnPrem_Sqlsrver_DW_properties_typeProperties_server": {
+			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
+		},
+		"LS_OnPrem_Sqlsrver_DW_properties_typeProperties_database": {
+			"value": "Visionboard_DB"
+		},
+		"LS_OnPrem_Sqlsrver_DW_properties_typeProperties_userName": {
+			"value": "azure_user"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
