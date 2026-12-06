@@ -27,6 +27,60 @@
 					},
 					"firstRowOnly": false
 				}
+			},
+			{
+				"name": "ForEach1",
+				"type": "ForEach",
+				"dependsOn": [
+					{
+						"activity": "Lkup_SQLTABLE_WATRMRK_DW",
+						"dependencyConditions": [
+							"Completed"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"items": {
+						"value": "@activity('LKUP_SQLTABLE_WATRMRK_DW')",
+						"type": "Expression"
+					},
+					"activities": [
+						{
+							"name": "EXEC_SQL_INCREAMENTAL",
+							"type": "ExecutePipeline",
+							"dependsOn": [],
+							"policy": {
+								"secureInput": false
+							},
+							"userProperties": [
+								{
+									"name": "TableSchema",
+									"value": "@item().TableSchema"
+								},
+								{
+									"name": "TableName",
+									"value": "@item().TableName"
+								},
+								{
+									"name": "WatermarkColumn",
+									"value": "@item().WatermarkColumn"
+								},
+								{
+									"name": "LastLoadValue",
+									"value": "@item().LastLoadValue"
+								}
+							],
+							"typeProperties": {
+								"pipeline": {
+									"referenceName": "Child_Pipeline_Increamental",
+									"type": "PipelineReference"
+								},
+								"waitOnCompletion": true
+							}
+						}
+					]
+				}
 			}
 		],
 		"annotations": []

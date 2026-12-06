@@ -7,12 +7,10 @@
 		},
 		"parameters": {
 			"schemaname": {
-				"type": "string",
-				"defaultValue": "dbo"
+				"type": "string"
 			},
 			"tablename": {
-				"type": "string",
-				"defaultValue": "DimCustomer"
+				"type": "string"
 			}
 		},
 		"annotations": [],
