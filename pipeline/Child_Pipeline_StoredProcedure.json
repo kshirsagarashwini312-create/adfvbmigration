@@ -22,11 +22,17 @@
 							"type": "String"
 						},
 						"TableName": {
-							"value": "@pipeline().parameters.TableSchema",
+							"value": {
+								"value": "@pipeline().parameters.TableName",
+								"type": "Expression"
+							},
 							"type": "String"
 						},
 						"WatermarkColumn": {
-							"value": "@pipeline().parameters.TableSchema",
+							"value": {
+								"value": "@pipeline().parameters.WatermarkColumn",
+								"type": "Expression"
+							},
 							"type": "String"
 						}
 					}
