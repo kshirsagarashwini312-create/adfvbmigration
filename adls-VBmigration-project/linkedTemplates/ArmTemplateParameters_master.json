@@ -23,10 +23,10 @@
 		"LS_LKUP_MAX_VALUE_password": {
 			"value": ""
 		},
-		"LS_SQLSERVER_TBLLKUP_password": {
+		"LS_OnPrem_Sqlsrver_DW_password": {
 			"value": ""
 		},
-		"LS_OnPrem_Sqlsrver_DW_password": {
+		"LS_SQLSERVER_TBLLKUP_password": {
 			"value": ""
 		},
 		"ADLS_SQL_PARQUET_properties_typeProperties_url": {
@@ -59,15 +59,6 @@
 		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
 			"value": "azure_user"
 		},
-		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
-			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
-		},
-		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
-			"value": "Visionboard_DB"
-		},
-		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
-			"value": "azure_user"
-		},
 		"LS_OnPrem_Sqlsrver_DW_properties_typeProperties_server": {
 			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
 		},
@@ -75,6 +66,15 @@
 			"value": "Visionboard_DB"
 		},
 		"LS_OnPrem_Sqlsrver_DW_properties_typeProperties_userName": {
+			"value": "azure_user"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_server": {
+			"value": "LAPTOP-K32G3OTN\\SQLEXPRESS"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_database": {
+			"value": "Visionboard_DB"
+		},
+		"LS_SQLSERVER_TBLLKUP_properties_typeProperties_userName": {
 			"value": "azure_user"
 		},
 		"containerUri": {
